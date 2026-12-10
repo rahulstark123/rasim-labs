@@ -62,7 +62,7 @@ export function Solutions() {
                         rel="noopener noreferrer"
                         className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-foreground underline-offset-4 hover:underline"
                       >
-                        Open HealthOS
+                        Open {domain.products?.[0]?.name ?? "product"}
                         <ArrowRight className="size-4" aria-hidden="true" />
                       </a>
                     )}

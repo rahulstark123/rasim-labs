@@ -27,7 +27,7 @@ export const SOLUTIONS_INTRO = {
   title: "Industries we serve",
   description:
     "Each industry has its own everyday work. We build tools for it, one product at a time.",
-  status: "HealthOS is live. More products launching soon.",
+  status: "HealthOS and TasksOS are live. More products launching soon.",
 };
 
 export const DOMAINS: Domain[] = [
@@ -44,7 +44,7 @@ export const DOMAINS: Domain[] = [
       "Billing and receipts",
     ],
     status: "live",
-    liveHref: "https://www.swwasthos.online",
+    liveHref: "https://healthos.rasimlabs.store",
     products: [
       {
         name: "HealthOS",
@@ -52,8 +52,8 @@ export const DOMAINS: Domain[] = [
         description:
           "Swwasth OS is clinic and hospital management software built for India. Run OPD token queues, online appointment booking, digital prescriptions, patient records, billing and follow-ups, from one simple, secure app.",
         links: [
-          { label: "Visit Swwasth OS", href: "https://www.swwasthos.online" },
-          { label: "Sign in", href: "https://www.swwasthos.online/login" },
+          { label: "Visit Swwasth OS", href: "https://healthos.rasimlabs.store" },
+          { label: "Sign in", href: "https://healthos.rasimlabs.store/login" },
         ],
       },
     ],
@@ -65,6 +65,17 @@ export const DOMAINS: Domain[] = [
     icon: "briefcase",
     description: "Simple solutions for small and medium businesses to manage customers, sales, stock and staff.",
     features: ["CRM and lead tracking", "Invoicing and GST billing", "Inventory management", "HR, attendance and analytics"],
+    status: "live",
+    liveHref: "https://tasksos.rasimlabs.store",
+    products: [
+      {
+        name: "TasksOS",
+        brand: "Rasim Labs initiative",
+        description:
+          "TasksOS helps MSME teams manage Kanban boards, Brain Boards, activity feed and announcements in one workspace. Start on the free plan, or try Pro free for 14 days.",
+        links: [{ label: "Visit TasksOS", href: "https://tasksos.rasimlabs.store" }],
+      },
+    ],
   },
   {
     id: "education",
