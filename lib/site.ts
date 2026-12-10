@@ -41,7 +41,7 @@ export const organizationJsonLd = {
   name: SITE.name,
   legalName: SITE.legalName,
   url: SITE.url,
-  logo: `${SITE.url}/icon.svg`,
+  logo: `${SITE.url}/apple-icon`,
   description: SITE.description,
   email: SITE.email,
   address: {
