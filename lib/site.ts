@@ -1,4 +1,4 @@
-const DEFAULT_SITE_URL = "https://rasimlabs.com";
+const DEFAULT_SITE_URL = "https://rasimlabs.store";
 
 export const SITE = {
   name: "Rasim Labs",
