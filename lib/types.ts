@@ -13,6 +13,18 @@ export type Domain = {
   icon: IconKey;
   description: string;
   features: string[];
+  /** "live" shows a Live badge and an optional link to the product. Anything else shows "Launching soon". */
+  status?: "live" | "soon";
+  liveHref?: string;
+  /** Products or apps in this industry. Empty or missing means none yet. */
+  products?: Product[];
+};
+
+export type Product = {
+  name: string;
+  brand?: string;
+  description: string;
+  links: { label: string; href: string }[];
 };
 
 export type IconPoint = {

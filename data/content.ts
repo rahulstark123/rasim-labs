@@ -2,7 +2,7 @@
  * All editable copy for the landing page lives here.
  * Edit text in this file; components only render what is defined here.
  */
-import type { Domain, FaqItem, IconPoint, LegalSection, NavItem, Testimonial } from "@/lib/types";
+import type { Domain, FaqItem, IconPoint, NavItem, Testimonial } from "@/lib/types";
 
 export const NAV_LINKS: NavItem[] = [
   { label: "Industries", href: "/#solutions" },
@@ -27,7 +27,7 @@ export const SOLUTIONS_INTRO = {
   title: "Industries we serve",
   description:
     "Each industry has its own everyday work. We build tools for it, one product at a time.",
-  status: "Products launching soon",
+  status: "HealthOS is live. More products launching soon.",
 };
 
 export const DOMAINS: Domain[] = [
@@ -42,6 +42,20 @@ export const DOMAINS: Domain[] = [
       "Digital patient records (EMR)",
       "E-prescriptions",
       "Billing and receipts",
+    ],
+    status: "live",
+    liveHref: "https://www.swwasthos.online",
+    products: [
+      {
+        name: "HealthOS",
+        brand: "Swwasth OS",
+        description:
+          "Swwasth OS is clinic and hospital management software built for India. Run OPD token queues, online appointment booking, digital prescriptions, patient records, billing and follow-ups, from one simple, secure app.",
+        links: [
+          { label: "Visit Swwasth OS", href: "https://www.swwasthos.online" },
+          { label: "Sign in", href: "https://www.swwasthos.online/login" },
+        ],
+      },
     ],
   },
   {
@@ -78,29 +92,30 @@ export const DOMAINS: Domain[] = [
   },
 ];
 
-export const HEALTHCARE = {
-  eyebrow: "Healthcare spotlight",
-  title: "Spend more time with patients, less time on paperwork.",
+/** AI tools the team uses to research, draft and build faster. Plain names only, no logos or endorsements. */
+export const AI_CREDITS = {
+  eyebrow: "Built with AI",
+  title: "We build faster with modern AI tools.",
   description:
-    "Our clinic tools are designed for busy doctors and small clinics. Everything from booking to records stays in one simple place.",
-  benefits: [
+    "We use AI assistants to think through problems, draft and review work, and explore ideas quickly. Our people still make every decision, check every result, and stand behind the software we ship.",
+  tools: [
     {
-      title: "Save time",
-      description: "Book, search and manage appointments in a few clicks instead of registers and phone calls.",
-      icon: "clock",
+      name: "Claude",
+      maker: "Anthropic",
+      role: "Thinking through problems, writing, and reviewing code.",
     },
     {
-      title: "Fewer missed appointments",
-      description: "Automatic reminders help patients remember their visits and keep your schedule full.",
-      icon: "bell",
+      name: "ChatGPT",
+      maker: "OpenAI",
+      role: "Drafting content, brainstorming, and quick research.",
     },
     {
-      title: "Digital records",
-      description: "Every patient's history, prescriptions and reports in one secure place, ready when you need them.",
-      icon: "file-heart",
+      name: "Gemini",
+      maker: "Google",
+      role: "Exploring design ideas and visual concepts.",
     },
-  ] satisfies IconPoint[],
-  cta: { label: "Book a free demo", href: "/#contact" },
+  ],
+  note: "Product names belong to their makers. We are not partnered with or endorsed by them.",
 };
 
 export const HOW_WE_WORK = {
@@ -343,120 +358,8 @@ export const ABOUT = {
     "Rasim Labs is an Indian software company, proud of where we come from. We build tools across healthcare, business, education, retail and hospitality, so people can spend less time on paperwork and more time on their work.",
 };
 
-export const LEGAL_LAST_UPDATED = "9 December 2026";
+export const LEGAL_LAST_UPDATED = "10 December 2026";
 
 export const LEGAL_DRAFT_NOTICE =
   "This page is a draft and must be reviewed by a qualified lawyer before it is published. Replace the TODO items before launch.";
 
-export const PRIVACY_POLICY = {
-  title: "Privacy Policy",
-  description: "How Rasim Labs collects, uses and protects personal information on this website.",
-  sections: [
-    {
-      heading: "Who we are",
-      body: [
-        "This website is operated by Rasim Labs (“we” or “us”). For privacy questions, write to hello@rasimlabs.com.",
-      ],
-    },
-    {
-      heading: "What we collect",
-      body: [
-        "When you send an enquiry through our contact form, we collect your name, email address, phone number, business type and the message you write.",
-        "This website does not take payments and does not ask for bank or card details.",
-      ],
-    },
-    {
-      heading: "Why we collect it",
-      body: [
-        "We use your details to reply to your enquiry and to arrange a consultation with you.",
-        "We will not use them for marketing unless you have agreed to it.",
-      ],
-    },
-    {
-      heading: "Cookies and local storage",
-      body: [
-        "This website does not use tracking or advertising cookies. It saves your light or dark theme choice in your browser’s local storage so the page can show your preference. You can clear it at any time from your browser settings.",
-      ],
-    },
-    {
-      heading: "Sharing your information",
-      body: [
-        "We do not sell personal information. We share it only with service providers that help us handle enquiries, and where the law requires it.",
-        "TODO: List the service providers you use (for example, your email provider) before launch.",
-      ],
-    },
-    {
-      heading: "How long we keep it",
-      body: [
-        "We keep enquiries only as long as needed to respond to you and keep basic business records.",
-        "TODO: Confirm where enquiries are stored and the retention period before launch.",
-      ],
-    },
-    {
-      heading: "Your rights",
-      body: [
-        "Under the Digital Personal Data Protection Act, 2023, you can ask what personal data we hold about you, ask us to correct or erase it, and withdraw your consent. Write to us at hello@rasimlabs.com to do so.",
-      ],
-    },
-    {
-      heading: "Grievances",
-      body: [
-        "If you have a concern about how we handle your data, contact us at hello@rasimlabs.com.",
-        "TODO: Add the name and contact details of the Grievance Officer, as required by law, before launch.",
-      ],
-    },
-    {
-      heading: "Changes to this policy",
-      body: [
-        "We may update this policy from time to time. The date at the top of this page shows the latest version.",
-      ],
-    },
-  ] satisfies LegalSection[],
-};
-
-export const TERMS_OF_USE = {
-  title: "Terms of Use",
-  description: "The terms that apply when you use the Rasim Labs website.",
-  sections: [
-    {
-      heading: "Accepting these terms",
-      body: ["By using this website, you agree to these terms. If you do not agree, please do not use the website."],
-    },
-    {
-      heading: "About this website",
-      body: [
-        "The information here is for general information about Rasim Labs and our services. We may change or remove content without notice.",
-      ],
-    },
-    {
-      heading: "Enquiries and quotes",
-      body: [
-        "Sending an enquiry through the contact form does not create a contract. Any project, price or timeline is agreed separately in writing.",
-      ],
-    },
-    {
-      heading: "Intellectual property",
-      body: [
-        "The text, design, logos and code on this website belong to Rasim Labs or its licensors. Do not copy them without our written permission.",
-      ],
-    },
-    {
-      heading: "Links to other websites",
-      body: [
-        "This website links to our business websites and to other sites for your convenience. We are not responsible for the content of other websites.",
-      ],
-    },
-    {
-      heading: "Limitation of liability",
-      body: [
-        "To the extent permitted by law, Rasim Labs is not liable for indirect losses that arise from using this website.",
-      ],
-    },
-    {
-      heading: "Governing law",
-      body: [
-        "These terms are governed by the laws of India. The courts at TODO: city, India, will have jurisdiction. Replace this before launch.",
-      ],
-    },
-  ] satisfies LegalSection[],
-};

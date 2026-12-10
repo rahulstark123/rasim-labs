@@ -1,58 +1,7 @@
-import { ArrowRight, CalendarCheck, CheckCircle2, FileText } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Reveal } from "@/components/reveal";
-import { HEALTHCARE } from "@/data/content";
-import { ICONS } from "@/lib/icons";
+import { CalendarCheck, CheckCircle2, FileText } from "lucide-react";
 
-export function HealthcareSpotlight() {
-  return (
-    <section id="healthcare" className="overflow-hidden bg-muted/50 py-28 sm:py-36">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16">
-        <div className="flex flex-col gap-6">
-          <Badge>{HEALTHCARE.eyebrow}</Badge>
-          <h2 className="text-balance text-3xl font-bold tracking-[-0.01em] text-foreground sm:text-4xl">
-            {HEALTHCARE.title}
-          </h2>
-          <p className="text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-            {HEALTHCARE.description}
-          </p>
-          <ul className="grid gap-4">
-            {HEALTHCARE.benefits.map((benefit) => {
-              const Icon = ICONS[benefit.icon];
-              return (
-                <li key={benefit.title} className="flex items-start gap-4 rounded-xl border border-border bg-card p-4">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-accent text-primary">
-                    <Icon className="size-5" aria-hidden="true" />
-                  </span>
-                  <div>
-                    <h3 className="font-semibold text-foreground">{benefit.title}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{benefit.description}</p>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-          <div>
-            <Button asChild size="lg">
-              <a href={HEALTHCARE.cta.href}>
-                {HEALTHCARE.cta.label}
-                <ArrowRight aria-hidden="true" />
-              </a>
-            </Button>
-          </div>
-        </div>
-
-        <Reveal delay={0.15}>
-          <ClinicCardMockup />
-        </Reveal>
-      </div>
-    </section>
-  );
-}
-
-/** Decorative doctor-view mockup built with code. */
-function ClinicCardMockup() {
+/** Decorative clinic schedule mockup built with code. Illustrative only, not real customer data. */
+export function ClinicCardMockup() {
   const slots = [
     { time: "10:00 AM", type: "Consultation", status: "Confirmed" },
     { time: "10:30 AM", type: "Follow-up", status: "Reminder sent" },

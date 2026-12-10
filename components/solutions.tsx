@@ -1,4 +1,4 @@
-import { Check, Clock } from "lucide-react";
+import { ArrowRight, Check, Clock } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { SectionHeading } from "@/components/section-heading";
 import { Reveal } from "@/components/reveal";
@@ -32,9 +32,16 @@ export function Solutions() {
                       <span className="flex size-12 items-center justify-center rounded-xl bg-accent text-primary">
                         <Icon className="size-6" aria-hidden="true" />
                       </span>
-                      <span className="rounded-full bg-muted px-2.5 py-1 text-[0.8125rem] font-medium text-muted-foreground">
-                        Launching soon
-                      </span>
+                      {domain.status === "live" ? (
+                        <span className="inline-flex items-center gap-1.5 rounded-full bg-primary px-2.5 py-1 text-[0.8125rem] font-medium text-primary-foreground">
+                          <span className="size-1.5 rounded-full bg-primary-foreground" aria-hidden="true" />
+                          Live
+                        </span>
+                      ) : (
+                        <span className="rounded-full bg-muted px-2.5 py-1 text-[0.8125rem] font-medium text-muted-foreground">
+                          Launching soon
+                        </span>
+                      )}
                     </div>
                     <CardTitle className="mt-4">{domain.title}</CardTitle>
                     <CardDescription>{domain.description}</CardDescription>
@@ -48,6 +55,17 @@ export function Solutions() {
                         </li>
                       ))}
                     </ul>
+                    {domain.status === "live" && domain.liveHref && (
+                      <a
+                        href={domain.liveHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-foreground underline-offset-4 hover:underline"
+                      >
+                        Open HealthOS
+                        <ArrowRight className="size-4" aria-hidden="true" />
+                      </a>
+                    )}
                   </CardContent>
                 </Card>
               </Reveal>

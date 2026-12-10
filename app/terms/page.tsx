@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/legal-page";
-import { TERMS_OF_USE } from "@/data/content";
+import { TERMS_OF_USE } from "@/data/legal";
 
 export const metadata: Metadata = {
   title: TERMS_OF_USE.title,

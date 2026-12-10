@@ -101,7 +101,7 @@ function IndustryTile({ domain, featured = false }: IndustryTileProps) {
           )}
         >
           <span className={cn("size-1.5 rounded-full", featured ? "bg-zinc-300" : "bg-foreground/40")} />
-          Launching soon
+          {domain.status === "live" ? "Live" : "Launching soon"}
         </span>
       </div>
       <div className="relative mt-8">
